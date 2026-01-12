@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply text-gray-900 antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-8 md:py-12 lg:py-16;
+  }
+
+  /* Blog Content Styles */
+  .blog-content {
+    @apply text-base md:text-lg text-gray-700 leading-relaxed;
+  }
+
+  .blog-content p {
+    @apply mb-6 leading-relaxed;
+  }
+
+  .blog-content p.lead {
+    @apply text-xl md:text-2xl font-semibold text-gray-900 mb-8 leading-relaxed;
+  }
+
+  .blog-content h2 {
+    @apply text-3xl md:text-4xl font-extrabold text-gray-900 mt-12 mb-6 leading-tight tracking-tight;
+  }
+
+  .blog-content h3 {
+    @apply text-2xl md:text-3xl font-bold text-gray-900 mt-8 mb-4 leading-tight;
+  }
+
+  .blog-content ul {
+    @apply my-6 space-y-3 list-disc list-inside;
+  }
+
+  .blog-content li {
+    @apply my-2 leading-relaxed;
+  }
+
+  .blog-content strong {
+    @apply font-bold text-gray-900;
+  }
+
+  .blog-content a {
+    @apply text-primary-600 no-underline hover:underline transition-all duration-300;
+  }
+
+  .blog-content blockquote {
+    @apply border-l-4 border-primary-600 pl-6 italic text-gray-600 my-8;
+  }
+}
+

@@ -1,0 +1,10 @@
+*
+!/.gitignore
+/framework/.gitignore
+/framework/cache/.gitignore
+/framework/cache/data/.gitignore
+/framework/sessions/.gitignore
+/framework/testing/.gitignore
+/framework/views/.gitignore
+/logs/.gitignore
+

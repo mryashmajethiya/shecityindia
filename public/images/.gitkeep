@@ -1,0 +1,8 @@
+# Images Folder
+# Place all your images here
+# 
+# Usage in Next.js:
+# <Image src="/images/your-image.jpg" alt="Description" />
+# 
+# Supported formats: .jpg, .jpeg, .png, .webp, .svg, .gif
+
